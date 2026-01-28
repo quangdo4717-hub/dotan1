@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đóng góp ý kiến cho thư viện</title>
+
+    <style>
+        h2 {
+            font-family: Verdana;
+            color: firebrick;
+        }
+        h3 {
+            color: indianred;
+        }
+        label {
+            font-size: 20px;
+        }
+        input {
+            background-color: yellow;
+        }
+        textarea {
+            background-color: ivory;
+        }
+    </style>
+    <script>
+        function hienCamOn() {
+            document.getElementById("noiDungGopY").style.display = "none";
+            document.getElementById("camOn").style.display = "block";
+        }
+    </script>
+</head>
+<body>
+<div id="noiDungGopY">
+    <h2>Đóng góp ý kiến cho thư viện của nhà trường</h2>
+    <h3>1. Thông tin về người góp ý</h3>
+    <label>Họ và tên:</label><br>
+    <input type="text"><br><br>
+    <label>Địa chỉ email:</label><br>
+    <input type="email"><br><br>
+    <h3>2. Đóng góp ý kiến</h3>
+    <label>Ý kiến đóng góp:</label><br>
+    <textarea rows="5" cols="40"></textarea><br><br>
+    <label>Thể loại cần bổ sung sách</label><br>
+    <input type="checkbox"> Truyện ngắn<br>
+    <input type="checkbox"> Kĩ năng sống<br>
+    <input type="checkbox"> Công nghệ thông tin<br>
+    <input type="checkbox"> Truyện tranh<br>
+    <input type="checkbox"> Lịch sử<br><br>
+
+    <input type="button" value="Góp ý" onclick="hienCamOn()">
+</div>
+<div id="camOn" style="display:none;">
+    <h2 style="color: firebrick;">Cảm ơn bạn đã đóng góp ý kiến</h2>
+    <p>
+        Chúng tôi xin ghi nhận ý kiến của bạn và sẽ cải tiến,
+        nâng cao chất lượng phục vụ hơn nữa trong thời gian sắp tới.
+    </p>
+</div>
+</body>
+</html>
